@@ -1,5 +1,5 @@
 spec_version: 1
-name: email-triage-agent
+name: email-triage-agent1
 type: space
 runtime: fastapi
 app: server.app:app
