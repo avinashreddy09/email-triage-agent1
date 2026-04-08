@@ -3,10 +3,10 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "email-triage-agent"
+name = "email-triage-agent1"
 version = "1.0.0"
 description = "Email Triage Environment"
 dependencies = ["openenv-core>=0.2.0"]
 
 [project.scripts]
-email-triage-agent = "server.app:main"
+email-triage-agent1 = "server.app:main"
